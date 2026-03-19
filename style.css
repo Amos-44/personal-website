@@ -1,0 +1,43 @@
+/* Body background */
+body {
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+/* GitHub link */
+header a {
+    color: #00ffff;  
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Projects grid */
+.project-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Project cards text alignment */
+.project-card {
+    text-align: center;
+}
+
+/* Images */
+.project-card img {
+    width: 100%;
+    height: auto;
+}
